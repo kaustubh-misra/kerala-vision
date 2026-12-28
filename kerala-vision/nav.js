@@ -8,7 +8,7 @@
     { href: "economy.html", label: "Economy", key: "economy" },
     { href: "livelihoods.html", label: "Livelihoods", key: "livelihoods" },
     { href: "agriculture.html", label: "Agriculture", key: "agriculture" },
-    { href: "education.html", label: "Skilling &amp; Employment", key: "education" },
+    { href: "skilling-employment.html", label: "Skilling &amp; Employment", key: "skilling" },
     { href: "entrepreneurship.html", label: "Entrepreneurship", key: "entrepreneurship" },
     { href: "health.html", label: "Health", key: "health" },
     { href: "data.html", label: "Data", key: "data" },
