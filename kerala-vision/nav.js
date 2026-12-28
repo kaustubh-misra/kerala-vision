@@ -31,7 +31,6 @@
   panel.className = "kv-panel";
   panel.innerHTML = `
     <nav class="kv-nav" aria-label="Primary">
-      <div class="kv-wordmark-link" style="visibility: hidden;" aria-hidden="true">Project: Kerala Vision</div>
       ${navHtml}
     </nav>
     <div class="kv-about-block">

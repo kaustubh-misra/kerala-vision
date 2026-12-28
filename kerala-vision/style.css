@@ -244,6 +244,36 @@ a {
   #kv-deck {
     padding-left: 16.5rem;
   }
+
+  /* Size the sidebar to the window height so the whole menu, tagline and
+     credit fit without scrolling. */
+  .kv-panel {
+    padding-top: clamp(0.75rem, 2.4vh, 1.75rem);
+    padding-bottom: clamp(0.75rem, 2.4vh, 1.75rem);
+  }
+
+  .kv-nav {
+    gap: clamp(0.2rem, 0.7vh, 0.4rem);
+  }
+
+  .kv-nav a {
+    font-size: clamp(15px, 2.5vh, 18px);
+    padding: clamp(0.2rem, 0.95vh, 0.7rem) 0.75rem;
+  }
+
+  .kv-about-block {
+    font-size: clamp(14px, 2.3vh, 18px);
+    line-height: 1.45;
+    margin-top: 1rem;
+  }
+
+  .kv-about-block p {
+    margin: 0 0 0.6em;
+  }
+
+  .kv-about-block p:last-child {
+    margin-bottom: 0;
+  }
 }
 
 /* Long-form article content (e.g. Why Kerala) */
